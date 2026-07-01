@@ -1,0 +1,25 @@
+﻿{
+    "module_id":  "F01-auth",
+    "domain":  "Foundation",
+    "feature_code":  "F01-A",
+    "feature_code_no_dash":  "F01A",
+    "feature_id":  "F-F01-auth-01",
+    "name":  "Màn hình đăng nhập",
+    "slug":  "man-hinh-dang-nhap",
+    "feature_dir":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-A-man-hinh-dang-nhap",
+    "srs_slice":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-A-man-hinh-dang-nhap/srs-slice.md",
+    "shared_context":  ".ai/skill_testcase/output/Foundation/F01-auth/shared-context.md",
+    "rtm":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-A-man-hinh-dang-nhap/RTM.md",
+    "rtm_index":  ".ai/skill_testcase/output/Foundation/F01-auth/RTM-index.md",
+    "source_srs":  ".ai/docs/markdown/Foundation/SRS-F01-auth.md",
+    "source_anchor":  "SRS section 3.2 F01-A",
+    "source_start_line":  112,
+    "source_end_line":  162,
+    "description":  "",
+    "generated_at":  "2026-06-27 16:34:24 +07:00",
+    "id_patterns":  {
+                        "condition":  "COND-F01-auth-F01A-NNN",
+                        "test_case":  "TC-F01-auth-F01A-[TYPE]-NNN"
+                    }
+}
+

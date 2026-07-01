@@ -1,0 +1,25 @@
+﻿{
+    "module_id":  "F01-auth",
+    "domain":  "Foundation",
+    "feature_code":  "F01-F",
+    "feature_code_no_dash":  "F01F",
+    "feature_id":  "F-F01-auth-06",
+    "name":  "Tạo người dùng mới",
+    "slug":  "tao-nguoi-dung-moi",
+    "feature_dir":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-F-tao-nguoi-dung-moi",
+    "srs_slice":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-F-tao-nguoi-dung-moi/srs-slice.md",
+    "shared_context":  ".ai/skill_testcase/output/Foundation/F01-auth/shared-context.md",
+    "rtm":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-F-tao-nguoi-dung-moi/RTM.md",
+    "rtm_index":  ".ai/skill_testcase/output/Foundation/F01-auth/RTM-index.md",
+    "source_srs":  ".ai/docs/markdown/Foundation/SRS-F01-auth.md",
+    "source_anchor":  "SRS section 3.2 F01-F",
+    "source_start_line":  304,
+    "source_end_line":  353,
+    "description":  "",
+    "generated_at":  "2026-06-27 16:34:24 +07:00",
+    "id_patterns":  {
+                        "condition":  "COND-F01-auth-F01F-NNN",
+                        "test_case":  "TC-F01-auth-F01F-[TYPE]-NNN"
+                    }
+}
+

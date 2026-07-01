@@ -1,0 +1,25 @@
+﻿{
+    "module_id":  "F01-auth",
+    "domain":  "Foundation",
+    "feature_code":  "F01-E",
+    "feature_code_no_dash":  "F01E",
+    "feature_id":  "F-F01-auth-05",
+    "name":  "Danh sách người dùng",
+    "slug":  "danh-sach-nguoi-dung",
+    "feature_dir":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-E-danh-sach-nguoi-dung",
+    "srs_slice":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-E-danh-sach-nguoi-dung/srs-slice.md",
+    "shared_context":  ".ai/skill_testcase/output/Foundation/F01-auth/shared-context.md",
+    "rtm":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-E-danh-sach-nguoi-dung/RTM.md",
+    "rtm_index":  ".ai/skill_testcase/output/Foundation/F01-auth/RTM-index.md",
+    "source_srs":  ".ai/docs/markdown/Foundation/SRS-F01-auth.md",
+    "source_anchor":  "SRS section 3.2 F01-E",
+    "source_start_line":  262,
+    "source_end_line":  303,
+    "description":  "",
+    "generated_at":  "2026-06-27 16:34:24 +07:00",
+    "id_patterns":  {
+                        "condition":  "COND-F01-auth-F01E-NNN",
+                        "test_case":  "TC-F01-auth-F01E-[TYPE]-NNN"
+                    }
+}
+

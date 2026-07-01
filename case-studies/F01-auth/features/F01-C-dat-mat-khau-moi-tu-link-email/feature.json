@@ -1,0 +1,25 @@
+﻿{
+    "module_id":  "F01-auth",
+    "domain":  "Foundation",
+    "feature_code":  "F01-C",
+    "feature_code_no_dash":  "F01C",
+    "feature_id":  "F-F01-auth-03",
+    "name":  "Đặt mật khẩu mới từ link email",
+    "slug":  "dat-mat-khau-moi-tu-link-email",
+    "feature_dir":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-C-dat-mat-khau-moi-tu-link-email",
+    "srs_slice":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-C-dat-mat-khau-moi-tu-link-email/srs-slice.md",
+    "shared_context":  ".ai/skill_testcase/output/Foundation/F01-auth/shared-context.md",
+    "rtm":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-C-dat-mat-khau-moi-tu-link-email/RTM.md",
+    "rtm_index":  ".ai/skill_testcase/output/Foundation/F01-auth/RTM-index.md",
+    "source_srs":  ".ai/docs/markdown/Foundation/SRS-F01-auth.md",
+    "source_anchor":  "SRS section 3.2 F01-C",
+    "source_start_line":  205,
+    "source_end_line":  245,
+    "description":  "",
+    "generated_at":  "2026-06-27 16:34:24 +07:00",
+    "id_patterns":  {
+                        "condition":  "COND-F01-auth-F01C-NNN",
+                        "test_case":  "TC-F01-auth-F01C-[TYPE]-NNN"
+                    }
+}
+

@@ -1,0 +1,25 @@
+﻿{
+    "module_id":  "F01-auth",
+    "domain":  "Foundation",
+    "feature_code":  "F01-K",
+    "feature_code_no_dash":  "F01K",
+    "feature_id":  "F-F01-auth-11",
+    "name":  "Xóa vai trò",
+    "slug":  "xoa-vai-tro",
+    "feature_dir":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-K-xoa-vai-tro",
+    "srs_slice":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-K-xoa-vai-tro/srs-slice.md",
+    "shared_context":  ".ai/skill_testcase/output/Foundation/F01-auth/shared-context.md",
+    "rtm":  ".ai/skill_testcase/output/Foundation/F01-auth/features/F01-K-xoa-vai-tro/RTM.md",
+    "rtm_index":  ".ai/skill_testcase/output/Foundation/F01-auth/RTM-index.md",
+    "source_srs":  ".ai/docs/markdown/Foundation/SRS-F01-auth.md",
+    "source_anchor":  "SRS section 3.2 F01-K",
+    "source_start_line":  481,
+    "source_end_line":  496,
+    "description":  "",
+    "generated_at":  "2026-06-27 16:34:24 +07:00",
+    "id_patterns":  {
+                        "condition":  "COND-F01-auth-F01K-NNN",
+                        "test_case":  "TC-F01-auth-F01K-[TYPE]-NNN"
+                    }
+}
+

@@ -1,0 +1,14 @@
+# 4. Review TC - F01-auth / F01-G
+
+HIGH: 0 | MEDIUM: 5 | LOW: 1
+
+| Loai | Check | TC bi loi | Mo ta loi | Severity | Goi y sua |
+|---|---|---|---|---|---|
+| COMPLETENESS | C1 / C2 | - | Field `Vai tro` trong SRS la multi-select khong bat buoc, nhung bo TC chua co case xoa het vai tro va save thanh cong. Cac TC hien tai chi giu/chon role hop le hoac chan role `superadmin`, nen chua cover requiredness `Khong` cua field nay. | MEDIUM | Bo sung TC FUNC/EP cho user dang co role, clear toan bo selection, bam `Save`, ky vong hien toast `User updated` va user khong con role nao hoac theo rule BA/Product da chot. |
+| CORRECTNESS | R4 | TC-F01-auth-F01G-INT-024, TC-F01-auth-F01G-SEC-031 | Cac TC yeu cau gui direct request/API test harness nhung chua ghi ro method, endpoint, payload day du va expected HTTP status/body. Tester kho thuc thi lai neu UI dropdown khong hien option hoac can verify bypass UI. | MEDIUM | Ghi ro route/method/payload, vi du `PUT /api/auth/users` kem `id`, `email`, `organizationId`, `roles`, expected 403/400/404 va assertion user khong doi. |
+| CORRECTNESS | R3 / R4 | TC-F01-auth-F01G-DT-009 | Decision table chay 4 row tren cung user nhung khong noi ro reset state sau moi row. Row 1 luu thanh cong lam doi email/org/role, co the anh huong precondition va expected cua cac row sau. | MEDIUM | Ghi moi row doc lap voi fixture reset/rollback sau row, hoac dung 4 user rieng de tranh data contamination. |
+| CONSISTENCY | S2 / TRACEABILITY | TC-F01-auth-F01G-PERF-032 | TC performance dang Pending vi chua co nguong response time cho request save user, trong khi SRS slice/shared context khong co NFR ve thoi gian save user. TC trace vao condition save thanh cong/loading, khong phai performance threshold. | MEDIUM | Bo TC performance khoi scope hien tai, hoac chot NFR/condition performance rieng co nguong response time truoc khi giu TC. |
+| TRACEABILITY | Feature -> US -> AC -> BR -> Condition -> TC | TC-F01-auth-F01G-INT-024 / COND-F01-auth-F01G-014 | TC kiem Organization phai thuoc tenant context, nhung RTM/condition trace COND-F01-auth-F01G-014 vao AC-US-F-F01-auth-07-01-04 / BR-F-F01-auth-07-03 la nhom doi mat khau/xoa session cu. Trace chain bi lech nghia nen coverage AC/BR cho tenant consistency khong dang tin. | MEDIUM | Cap nhat trace condition/TC tenant consistency sang constraint tenant isolation/permission phu hop, hoac tao BR/condition rieng neu RTM hien tai chua co anchor dung. |
+| CORRECTNESS | R4 | TC-F01-auth-F01G-FUNC-025 | Steps chi ghi `Mo form edit user` trong khi expected dung URL `/backend/users/usr-f01g-target/edit`; precondition cung chua neu ro fixture `usr-f01g-target` dang co data gi truoc khi mock HTTP 500. | LOW | Ghi ro URL edit user, data ban dau cua user va cach bat mock 500 de tester thuc thi lai duoc. |
+
+CHECKPOINT: Khong co loi HIGH; QA/fix loop nen xu ly cac loi MEDIUM truoc khi dem bo TC sang automation.
